@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GYMeowl+ | Gimnasios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">GYMeowl+</a>
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-overlay"></div>
+      <div class="nav-links-wrap">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li><li><a class="active" href="gimnasios.html">Gimnasios</a></li><li><a href="clases.html">Clases</a></li><li><a href="productos.html">Productos</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="perfil.html">Tu Espacio</a></li><li><a href="contacto.html">Contacto</a></li>
+        </ul><a class="btn btn-accent" href="inscripcion.html">¡Inscríbete ya!</a>
+      </div>
+    </nav>
+  </header>
+  <main class="section container">
+    <div class="section-title"><h1>Gimnasios</h1></div>
+    <div class="filter-bar">
+      <input id="gym-search" type="text" placeholder="Buscar por nombre o ciudad..." />
+    </div>
+    <div class="cards-grid four" id="gym-list">
+      <article class="card gym-card" data-name="Averanda" data-city="Cuernavaca"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Averanda"><h3>Averanda</h3><p>Cuernavaca</p><p>Av. Teopanzolco 123</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Los Cedros" data-city="Jiutepec"><img src="https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?auto=format&fit=crop&w=800&q=80" alt="Los Cedros"><h3>Los Cedros</h3><p>Jiutepec</p><p>Blvd. Cuauhnáhuac 221</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Plaza San Diego" data-city="Cuernavaca"><img src="https://images.unsplash.com/photo-1571019613914-85f342c55f40?auto=format&fit=crop&w=800&q=80" alt="Plaza San Diego"><h3>Plaza San Diego</h3><p>Cuernavaca</p><p>Calle Río Mayo 89</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Power Fit Center" data-city="CDMX"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Power Fit Center"><h3>Power Fit Center</h3><p>CDMX</p><p>Insurgentes Sur 1001</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Elite Gym" data-city="Ecatepec"><img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=800&q=80" alt="Elite Gym"><h3>Elite Gym</h3><p>Ecatepec</p><p>Av. Central 55</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Iron House" data-city="Tlalnepantla"><img src="https://images.unsplash.com/photo-1581009137042-c552e485697a?auto=format&fit=crop&w=800&q=80" alt="Iron House"><h3>Iron House</h3><p>Tlalnepantla</p><p>Mario Colín 702</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Strong Fitness" data-city="Naucalpan"><img src="https://images.unsplash.com/photo-1434608519344-49d77a699e1d?auto=format&fit=crop&w=800&q=80" alt="Strong Fitness"><h3>Strong Fitness</h3><p>Naucalpan</p><p>Periférico Norte 330</p><button class="btn">Ver más</button></article>
+      <article class="card gym-card" data-name="Urban Gym" data-city="Nezahualcóyotl"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80" alt="Urban Gym"><h3>Urban Gym</h3><p>Nezahualcóyotl</p><p>Av. Pantitlán 70</p><button class="btn">Ver más</button></article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><div class="socials"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Twitter</a></div><p>Equipo 23 — Alcantara Morales Luis Fernando · Castillo Espino Diego Eduardo — Grupo 601 — Cobach 19 Ecatepec</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

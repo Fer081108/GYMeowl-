@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GYMeowl+ | Productos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container"><a class="logo" href="index.html">GYMeowl+</a><button class="hamburger" aria-label="Abrir menú" aria-expanded="false">☰</button><div class="nav-overlay"></div><div class="nav-links-wrap"><ul class="nav-links"><li><a href="index.html">Inicio</a></li><li><a href="gimnasios.html">Gimnasios</a></li><li><a href="clases.html">Clases</a></li><li><a class="active" href="productos.html">Productos</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="perfil.html">Tu Espacio</a></li><li><a href="contacto.html">Contacto</a></li></ul><a class="btn btn-accent" href="inscripcion.html">¡Inscríbete ya!</a></div></nav></header>
+  <main class="section container">
+    <div class="section-title"><h1>Productos</h1></div>
+    <div class="filter-buttons">
+      <button class="btn filter-btn active" data-filter="all">Todos</button>
+      <button class="btn filter-btn" data-filter="suplementos">Suplementos</button>
+      <button class="btn filter-btn" data-filter="accesorios">Accesorios</button>
+      <button class="btn filter-btn" data-filter="ropa">Ropa deportiva</button>
+    </div>
+    <div class="cards-grid three" id="product-list">
+      <article class="card product-card" data-category="suplementos"><img src="https://images.unsplash.com/photo-1579722821273-0f6c09e6d7fd?auto=format&fit=crop&w=900&q=80" alt="Proteina Whey"><h3>Proteina Whey</h3><p>Recuperacion y crecimiento muscular.</p></article>
+      <article class="card product-card" data-category="accesorios"><img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=900&q=80" alt="Guantes Fitness"><h3>Guantes Fitness</h3><p>Proteccion y agarre seguro.</p></article>
+      <article class="card product-card" data-category="accesorios"><img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=900&q=80" alt="Shaker Pro"><h3>Shaker Pro</h3><p>Mezcla perfecta para tus suplementos.</p></article>
+      <article class="card product-card" data-category="accesorios"><img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=900&q=80" alt="Mochila Deportiva"><h3>Mochila Deportiva</h3><p>Practica, resistente y con estilo.</p></article>
+      <article class="card product-card" data-category="ropa"><img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80" alt="Outfit Deportivo"><h3>Outfit Deportivo</h3><p>Comodidad y alto rendimiento.</p></article>
+      <article class="card product-card" data-category="accesorios"><img src="https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?auto=format&fit=crop&w=900&q=80" alt="Mancuernas Pro"><h3>Mancuernas Pro</h3><p>Entrena fuerza en casa o gimnasio.</p></article>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-content"><div class="socials"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Twitter</a></div><p>Equipo 23 — Alcantara Morales Luis Fernando · Castillo Espino Diego Eduardo — Grupo 601 — Cobach 19 Ecatepec</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
